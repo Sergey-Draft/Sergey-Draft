@@ -16,29 +16,23 @@
 
 ---
 
-### 🧑‍💻 About Me
+### 👨‍💻 About Me
 
-I'm a Frontend Engineer with **4+ years of experience** building complex CRM and SaaS products. I specialize in **data-heavy interfaces** — large tables, role-based systems, and real-time functionality.
+I build things with **React, Next.js, TypeScript, and a bit of backend spice** (NestJS, PostgreSQL, Docker).  
+I enjoy working on complex interfaces, big tables, and making things feel snappy.
 
-- 🚀 **Core Stack:** React, Next.js, TypeScript, Redux Toolkit, Zustand
-- 🎨 **UI:** Tailwind CSS, shadcn/ui, MUI, Ant Design
-- ⚙️ **Backend & DevOps:** Node.js, NestJS, PostgreSQL, Docker, CI/CD
-
-📍 **Location:** Georgia (relocating in 2027) · 💻 Remote
+When I'm not coding, I'm probably thinking about code. Or drinking coffee. Or both.
 
 ---
 
-### 🤡 A Little Joke (Since Projects Are Not Ready Yet)
+### 🤡 One Joke
 
 > **Why do developers prefer dark mode?**  
 > Because light mode attracts too many bugs. 🐛
 
-…and also because my projects are still in the "polishing" phase.  
-But hey, a good README is half the battle, right? 😄
-
 ---
 
-### 📫 How to Reach Me
+### 📫 Get in Touch
 
 - **Telegram:** [@Sergey_Kratovich](https://t.me/Sergey_Kratovich)
 - **LinkedIn:** [linkedin.com/in/sergey-kratovich](https://www.linkedin.com/in/sergey-kratovich)
@@ -46,7 +40,7 @@ But hey, a good README is half the battle, right? 😄
 
 ---
 
-### 📊 GitHub Stats (Just for Fun)
+### 📊 Stats (Just Because)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sergey-Draft&layout=compact&theme=dark&hide_border=true" alt="Top Langs" />
